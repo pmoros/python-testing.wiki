@@ -21,3 +21,5 @@ The `patch` function takes a string which is the method that is supposed to repl
 * **Run the test cases:** `python -m unittest discover -s "tests/unit/" -p "test_*.py"`
 * **Generate coverage report (coverage.xml):** `coverage run --source python_learning -m unittest discover && coverage xml -i`
 
+## Integration test
+It is considered best practice to write integration and unit test at the same time, because usually we are working in paralell in different features and we want to see how they work together.
