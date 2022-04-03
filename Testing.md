@@ -1,7 +1,7 @@
 ## Unit test
 Unit testing allows us to see how a specific unit of functionality behaves, independently of the other units, we just care about the input it handles and the expected output. A unit test must be completely independent, here is when **mocking** comes, if for any reason we need something from another function, we can create our dummy function and specify its return to mock it.
 
-We will need a way to return multiple values when we are mocking, a value for each case we handle, that is when **side effects** take place in the testing process. Side effects are a list of return values for the our mock function.
+We will need a way to return multiple values when we are mocking, a value for each case we handle, that is when **side effects** take place in the testing process. Side effects are a list of return values for our mock function. It may be necessary to initialize other objects to objects in the side effects return list, for this purpose we can use **Mock** to create a dummy object.
 
 ### Using unittest
 #### Libraries and header
